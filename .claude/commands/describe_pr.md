@@ -13,7 +13,6 @@ You are tasked with generating a comprehensive pull request description followin
    - If it doesn't exist, inform the user that their `humanlayer thoughts` setup is incomplete and they need to create a PR description template at `thoughts/shared/pr_description.md`
    - Read the template carefully to understand all sections and requirements
 
-
 2. **Identify the PR to describe:**
    - Check if the current branch has an associated PR: `gh pr view --json url,number,title,state 2>/dev/null`
    - If no PR exists for the current branch, or if on main/master, list open PRs: `gh pr list --limit 10 --json number,title,headRefName,author`
@@ -58,7 +57,7 @@ You are tasked with generating a comprehensive pull request description followin
 
 8. **Save and sync the description:**
    - Write the completed description to `thoughts/shared/prs/{number}_description.md`
-   - Run `humanlayer thoughts sync` to sync the thoughts directory
+   - Run `thoughts-sync.sh` to sync the thoughts directory
    - Show the user the generated description
 
 9. **Update the PR:**
